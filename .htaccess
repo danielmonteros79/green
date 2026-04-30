@@ -1,0 +1,5 @@
+#ErrorDocument 403 /403.html
+#ErrorDocument 401 /v-web/errdocs/401.html
+#ErrorDocument 500 /v-web/errdocs/500.html
+#ErrorDocument 400 /400.html
+ErrorDocument 404 /lector/404.php

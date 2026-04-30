@@ -1,0 +1,117 @@
+body{
+	background:white;
+	font-family:arial,sans-serif;
+	font-size:12px;
+	padding:0em;
+	margin:0em;	
+}
+a,a:link{color:#009;}
+a:visited{color:#551a8b;}
+a:active{color:#f00;}
+input{margin-right:.5em;}
+#top{
+	float:left;
+	clear: both;
+	padding:.3em 0em 0em 0em;	
+}
+#top .left{
+	float:left;
+	padding:.5em;
+}
+#top .left span.home{
+	font-size:230%;
+}
+#top .middle {
+	float:left;
+	padding:1em 0em 0 0;
+}
+#top .right {
+	float:right;
+	padding:.5em 0em;
+}
+#top .right select{
+	height: 24px;
+	margin:1px;
+}
+#wrap{
+	background:white;
+	width:99%;
+}
+.flag-ar{
+	float:left;
+	width:16px;
+	height:13px;
+	background: url(../images/flag-ar.gif) no-repeat;
+	margin:1px 4px 0 0;
+}
+.flag-br{
+	float:left;
+	width:16px;
+	height:13px;
+	background: url(../images/flag-br.gif) no-repeat;
+	margin:1px 4px 0 0;
+}
+.flag-uy{
+	float:left;
+	width:16px;
+	height:13px;
+	background: url(../images/flag-uy.gif) no-repeat;
+	margin:1px 4px 0 0;
+}
+#left{
+	float:left;
+	width:20%;	
+}
+#center{	
+	float:left;
+	width:75%;
+	padding:1em;
+}
+#center div.title{	
+	font-size:145%;
+	border-bottom: 4px solid #eef;
+	margin-bottom:.3em;
+}
+#left .box{
+	padding:1em;	
+}
+#left .title{
+	font-size:145%;
+	border-bottom: 4px solid #eef;
+	margin-bottom:.3em;
+}
+
+#left .content{
+	border:1px solid #eef;
+	padding:3px;
+	color:black;
+	font-size:110%;
+}
+
+#left li{
+	font-size:110%;
+}
+
+.info{	
+	background:#333;
+	padding:1em;
+	color:white;
+}
+.item span.title{
+	font-size:12px;
+	font-weight:bold;
+}
+
+#latest{	
+	padding:0em;
+}
+#latest .item{
+	padding:1em;
+	background:#f5f5f5;
+	border-bottom:2px solid transparent;
+}
+#footer{
+	width:100%;
+	background:blue;
+	color:white;
+}
